@@ -1,15 +1,5 @@
 # niri.nix
 { inputs, pkgs, ... }:
-let
-
-  # Pinned to the last nixpkgs commit shipping xwayland-satellite 0.8.1,
-  # to work around the 0.8.2 regression where Steam's popup/dropdown menus
-  # close instantly under niri (see xwayland-satellite issue #503).
-  pinnedNixpkgs = import inputs.nixpkgs-xsat-pin {
-    inherit (pkgs) system;
-  };
-
-in
 {
 
   home.packages =
@@ -21,9 +11,6 @@ in
       libnotify
       wl-clipboard
       krita
-    ]
-    ++ [
-      pinnedNixpkgs.xwayland-satellite
     ];
 
   programs.fuzzel = {
@@ -73,7 +60,7 @@ in
       scale 1.0
     }
     output "DP-1" {
-      mode "2560x1440@170"
+      mode "3840x2160@144"
       position x=2560 y=0
       scale 1.0
     }

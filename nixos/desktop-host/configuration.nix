@@ -160,6 +160,7 @@
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   environment.systemPackages = with pkgs; [
+    xwayland-satellite
     vial
     via
     libwacom
@@ -220,12 +221,6 @@
         ClientTransportPlugin = "obfs4 exec ${pkgs.obfs4}/bin/lyrebird";
         Bridge = "obfs4 IP:ORPort [fingerprint]";
       };
-    };
-
-    sunshine = {
-      enable = true;
-      capSysAdmin = true;
-      openFirewall = true;
     };
 
     flatpak.enable = true;

@@ -51,7 +51,7 @@
         ];
         env = {
           # Wayland-specific
-          SDL_VIDEODRIVER = "wayland";
+          SDL_VIDEODRIVER = "wayland,x11";
           GDK_BACKEND = "wayland";
 
           # AMD GPU optimizations (if applicable)

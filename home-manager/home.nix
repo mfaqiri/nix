@@ -5,7 +5,7 @@
 }:
 {
   imports = [
-    inputs.nvf.homeManagerModules.default
+    inputs.nvf.homeModules.default
     ./nvim/nvim.nix
     ./kitty.nix
     ./emulators.nix
@@ -36,6 +36,7 @@
     };
   };
   home.packages = with pkgs; [
+    claude-code
     gef
     ueviewer
     stoat-desktop
