@@ -55,6 +55,7 @@ in
       }
       "awscli-local"
       "uv"
+      "nuget"
     ];
 
     casks = [
