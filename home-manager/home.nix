@@ -104,7 +104,7 @@
     transmission_4-gtk
     #makemkv
     ghidra
-    vesktop
+    discord
     rpcs3
     ludusavi
     # # Adds the 'hello' command to your environment. It prints a friendly
