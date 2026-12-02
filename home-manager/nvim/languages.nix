@@ -79,7 +79,7 @@
             '';
           };
           arduino_language_server = {
-            cmd = [ "arduino-language-server" ];
+            cmd = [ "${pkgs.arduino-language-server}/bin/arduino-language-server" ];
             filetypes = [ "arduino" ];
             rootMarkers = [
               "*.ino"

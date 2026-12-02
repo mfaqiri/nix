@@ -20,7 +20,10 @@ in
 
   homebrew = {
     enable = true;
-
+    taps = [
+      "hashicorp/tap"
+      "terraform-linters/tap"
+    ];
     brews = [
       "gh"
       "qemu"
@@ -41,6 +44,11 @@ in
       "direnv"
       "actionlint"
       "terragrunt"
+      "hashicorp/tap/terraform"
+      "hashicorp/tap/terraform-ls"
+      "ripgrep"
+      "fd"
+      "node"
       {
         name = "colima";
         start_service = true;
@@ -55,6 +63,7 @@ in
       "cursor"
       "granola"
       "windows-app"
+      "terraform-linters/tap/tflint"
     ];
   };
   fonts.packages = with pkgs; [

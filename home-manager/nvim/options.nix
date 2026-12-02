@@ -1,37 +1,44 @@
 { ... }: {
   programs.nvf.settings.vim = {
 
-    /*assistant.avante-nvim = {
-      enable = true;
+    /*
+      assistant.avante-nvim = {
+        enable = true;
 
-      setupOpts = {
-        provider = "ollama";
-        auto_suggestions_provider = "ollama"; # stops it defaulting to Claude
+        setupOpts = {
+          provider = "ollama";
+          auto_suggestions_provider = "ollama"; # stops it defaulting to Claude
 
-        providers = {
-          ollama = {
-            "__inherited_from" = "openai"; # needs quoting in Nix
-            api_key_name = "";
-            endpoint = "http://127.0.0.1:11434/v1";
-            model = "qwen3.5:9b";
+          providers = {
+            ollama = {
+              "__inherited_from" = "openai"; # needs quoting in Nix
+              api_key_name = "";
+              endpoint = "http://127.0.0.1:11434/v1";
+              model = "qwen3.5:9b";
+            };
+          };
+
+          behaviour = {
+            auto_suggestions = false;
+            auto_set_highlight_group = true;
+            auto_set_keymaps = true;
+            auto_apply_diff_after_generation = false;
+            support_paste_from_clipboard = true;
+          };
+
+          windows = {
+            position = "right";
+            wrap = true;
+            width = 35;
           };
         };
-
-        behaviour = {
-          auto_suggestions = false;
-          auto_set_highlight_group = true;
-          auto_set_keymaps = true;
-          auto_apply_diff_after_generation = false;
-          support_paste_from_clipboard = true;
-        };
-
-        windows = {
-          position = "right";
-          wrap = true;
-          width = 35;
-        };
       };
-    };*/
+    */
+    filetype = {
+      filename = {
+        "terragrunt.hcl" = "hcl";
+      };
+    };
 
     tabline.nvimBufferline.setupOpts.options = {
       tab_size = 2;

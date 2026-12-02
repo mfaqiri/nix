@@ -4,6 +4,7 @@ let
 in
 {
   imports = [
+    ./terraform.nix
     ./keymaps.nix
     ./options.nix
     ./languages.nix
