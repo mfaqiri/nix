@@ -16,6 +16,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    eacnix.url = "github:samos667/eacnix";
+
     nvf = {
       url = "github:notashelf/nvf";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -68,6 +70,7 @@
           modules = [
             ./nixos/desktop-host/configuration.nix
             inputs.lanzaboote.nixosModules.lanzaboote
+            inputs.eacnix.nixosModules.default
             inputs.home-manager.nixosModules.home-manager
             {
               home-manager.useUserPackages = true;

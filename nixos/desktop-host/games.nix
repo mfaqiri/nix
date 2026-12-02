@@ -1,4 +1,10 @@
 {pkgs, ...}: {
+  # Separate "eac" boot path on Fedora's signed kernel for EAC Linux v2 games
+  eacnix = {
+    enable = true;
+    boot.addToBootOrder = true;
+  };
+
   environment.systemPackages = with pkgs; [
     mono
     protonup-ng
