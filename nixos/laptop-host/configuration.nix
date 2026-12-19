@@ -88,6 +88,7 @@
     adwaita-icon-theme
     firefox
     kitty
+    obs-studio
   ];
 
   fonts.packages = with pkgs; [
